@@ -1,0 +1,102 @@
+@media (max-width : 1300px){
+    .left{
+        background-color: rgb(0, 0, 0);
+        position: absolute;
+        left: -142%;
+        transition: all 0.3s;
+        z-index: 1;
+        width: 433px;
+        padding: 0;
+    }
+    .right{
+        width: 100vw;
+    }
+    .playbar{
+        width: 90vw;
+        font-size: 10px;
+        margin-top: 20px;
+    }
+    .aboveBar{
+        margin: 6px;
+    }
+    .seekbar{
+        width: 90vw;
+    }
+    .hamburger{
+    display: block;
+    }
+    .close img{
+        height: 27px;
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        display: block;
+    }
+}
+@media (max-width:800px){
+    .left{
+        width: 333px;
+    }
+    .cardContainer{
+        justify-content: center ;
+    }
+    .spotifyPlaylist .card{
+        width: 40vw;
+        margin-bottom: 2em;
+    }
+    .playbar{
+        width: 90vw;
+        font-size: 10px;
+        margin-top: 20px;
+    }
+    .aboveBar{
+        margin: 6px;
+    }
+    .timevol{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+@media (max-width:500px){
+    .left{
+        width: 333px;
+    }
+    .spotifyPlaylist .card{
+        width: 90vw;
+    }
+    .playbar{
+        width: 80vw;
+        flex-direction: column;
+        
+    }
+     .aboveBar{
+        margin: 6px;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+    .seekbar{
+        width: 80vw;
+    }
+    #signup{
+    margin-right: 0.9em;
+    font-size: 11px;
+    }
+    #login{
+        padding: 11px;
+        border-radius: 20px;
+        font-size: 13px;
+        width: 7em;
+        font-weight: 900;
+        transition: all 0.2s ease-in-out 0s;
+        cursor: pointer;
+        border: none;
+    }
+    .cardContainer{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    max-height: 47vh;
+    overflow-y: auto;
+}
+}

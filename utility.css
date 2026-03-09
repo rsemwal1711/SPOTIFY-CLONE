@@ -1,0 +1,64 @@
+.border{
+    border:2px solid red;
+    margin: 3px;
+}
+.flex{
+    display: flex;
+}
+.justify-center{
+    justify-content: center;
+}
+.items-center{
+    align-items: center;
+}
+.bg-black{
+    background-color: black;
+    color: white;
+}
+.bg-blue{
+    background: linear-gradient(to left , #311e60,#121212);
+}
+.bg-grey{
+    background: linear-gradient(to left , #311e60,#121212);
+    transition: all 0.2s ease-in-out 0s;
+}
+.invert{
+    filter: invert(1);
+}
+.rounded{
+    border-radius: 8px;
+}
+.m-1{
+    margin: 5px;
+}
+.p-1{
+    padding: 10px;
+}
+
+
+
+
+/* For modern browsers (Webkit-based: Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a; /* Dark background for track */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444;       /* Dark gray thumb */
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;       /* Slightly lighter on hover */
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #326262 #000000; /* thumb color, track color */
+}
